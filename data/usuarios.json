@@ -1,0 +1,18 @@
+[
+  {
+    "id": "P1",
+    "nombre": "Samuel",
+    "rol": "paciente"
+  },
+  {
+    "id": "T1",
+    "nombre": "Santiago",
+    "rol": "terapeuta",
+    "especialidad": "General"
+  },
+  {
+    "id": "P2",
+    "nombre": "Sebastian",
+    "rol": "paciente"
+  }
+]

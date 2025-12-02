@@ -1,0 +1,22 @@
+[
+  {
+    "userId": "P1",
+    "nombre": "Samuel",
+    "apellidos": "Restrepa",
+    "documento": "10009822",
+    "edad": 20,
+    "ciudadResidencia": "Mzl",
+    "diagnostico": "Diarrea",
+    "antecedentes": "Colicos"
+  },
+  {
+    "userId": "P2",
+    "nombre": "Sebastian",
+    "apellidos": "Cardona",
+    "documento": "123",
+    "edad": 20,
+    "ciudadResidencia": "Mzl",
+    "diagnostico": "Mareos",
+    "antecedentes": "Vertigo"
+  }
+]
